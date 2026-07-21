@@ -1,0 +1,65 @@
+#gptini-overlay-container {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 360px;
+  height: 560px;
+  min-width: 260px;
+  min-height: 220px;
+  max-width: 90vw;
+  max-height: 90vh;
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  resize: both;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+#gptini-overlay-container.gptini-hidden {
+  height: auto;
+  min-height: 0;
+}
+
+#gptini-overlay-container.gptini-hidden #gptini-overlay-iframe {
+  display: none;
+}
+
+#gptini-overlay-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  background: #f7f7f8;
+  color: #353740;
+  font-size: 12px;
+  cursor: move;
+  user-select: none;
+}
+
+#gptini-overlay-toggle {
+  background: #ececf1;
+  color: #353740;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+#gptini-overlay-toggle:hover {
+  background: #d9d9e3;
+}
+
+#gptini-overlay-opacity {
+  flex: 1;
+}
+
+#gptini-overlay-iframe {
+  flex: 1;
+  width: 100%;
+  border: none;
+}
